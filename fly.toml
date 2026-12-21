@@ -1,5 +1,5 @@
-app = "nyx-alerts"
-primary_region = "mad"
+app = "nyxbyte-alerts"
+primary_region = "fra"
 
 [build]
 
