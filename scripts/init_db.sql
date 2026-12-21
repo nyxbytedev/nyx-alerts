@@ -30,3 +30,9 @@ create table if not exists alert_log (
 
 create index if not exists alert_log_source_sent_idx
   on alert_log (source, sent_at desc);
+
+-- service_role needs explicit grants in Supabase projects created after late 2026.
+grant select, insert, update, delete on public.subscribers to service_role;
+grant select, insert, update, delete on public.subscriptions to service_role;
+grant select, insert, update, delete on public.alert_log to service_role;
+grant usage, select on all sequences in schema public to service_role;
