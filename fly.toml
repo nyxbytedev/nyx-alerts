@@ -1,0 +1,12 @@
+app = "nyx-alerts"
+primary_region = "mad"
+
+[build]
+
+[env]
+  LOG_LEVEL = "INFO"
+
+[[vm]]
+  cpu_kind = "shared"
+  cpus = 1
+  memory_mb = 256
